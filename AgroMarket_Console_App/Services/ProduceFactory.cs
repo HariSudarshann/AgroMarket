@@ -1,7 +1,7 @@
 ﻿using AgroMarket_Console_App.Entity;
 using Microsoft.Data.SqlClient;
 
-namespace AgroMarket_Console_App.Dao
+namespace AgroMarket_Console_App.Services
 {
     public static class ProduceFactory
     {

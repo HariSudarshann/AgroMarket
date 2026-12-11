@@ -1,10 +1,11 @@
-﻿using AgroMarket_Console_App.Entity;
+﻿using AgroMarket_Console_App.Dao;
+using AgroMarket_Console_App.Entity;
 using AgroMarket_Console_App.Exceptions;
 using AgroMarket_Console_App.Util;
 using Microsoft.Data.SqlClient;
 
 
-namespace AgroMarket_Console_App.Dao
+namespace AgroMarket_Console_App.Services
 {
     public class FarmService : IFarmService
     {
