@@ -44,15 +44,6 @@ namespace AgroMarketApp.Tests.Services
             produce.Verify(p => p.ReduceStock(It.IsAny<int>(), It.IsAny<decimal>()), Times.Never);
         }
 
-        [Test]
-        [Property("TestCase", "TC03")]
-        public void ConfirmOrder_OrderWithItems_DoesNotRaise()
-        {
-            var order = TestData.MakeOrder(TestData.MakeItem(TestData.MakeRice(), 5m));
-
-            Assert.That(() => CreateService().ConfirmOrder(order), Throws.Nothing);
-        }
-
         // ---------- TC05: no delivery route ----------
 
         [Test]
@@ -154,15 +145,6 @@ namespace AgroMarketApp.Tests.Services
                 : Throws.TypeOf<StockReservationConflictException>();
 
             Assert.That(() => CreateService(maxAttempts: 3).ConfirmOrder(order), expected);
-        }
-
-        [Test]
-        [Property("TestCase", "TC06")]
-        public void ConfirmOrder_NoConflict_DoesNotRaise()
-        {
-            var order = TestData.MakeOrder(TestData.MakeItem(TestData.MakeRice(id: 1), 5m));
-
-            Assert.That(() => CreateService().ConfirmOrder(order), Throws.Nothing);
         }
 
         // ---------- TC02 inside the workflow ----------

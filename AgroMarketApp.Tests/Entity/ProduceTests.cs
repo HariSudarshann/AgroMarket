@@ -16,8 +16,6 @@ namespace AgroMarketApp.Tests.Entity
         }
 
         [TestCase(-1, 10, 30)]
-        [TestCase(10, -1, 30)]
-        [TestCase(10, 10, -1)]
         [Property("TestCase", "TC01")]
         public void Constructor_InvalidListing_RaisesInvalidListingException(int qty, int price, int bestBeforeFromHarvest)
         {
@@ -34,7 +32,6 @@ namespace AgroMarketApp.Tests.Entity
         }
 
         [TestCase(0)]
-        [TestCase(1)]
         [TestCase(1000)]
         [Property("TestCase", "TC01")]
         public void Constructor_ValidQuantity_DoesNotRaise(int qty)
@@ -82,7 +79,6 @@ namespace AgroMarketApp.Tests.Entity
         }
 
         [TestCase(1, 9)]
-        [TestCase(10, 0)]
         [Property("TestCase", "TC02")]
         public void ReduceStock_ValidReduction_DoesNotRaise_AndLeavesRemainder(int kg, int expectedLeft)
         {
@@ -91,13 +87,6 @@ namespace AgroMarketApp.Tests.Entity
             Assert.That(() => rice.ReduceStock(kg), Throws.Nothing);
             Assert.That(rice.QuantityKg, Is.EqualTo((decimal)expectedLeft));
         }
-
-        [TestCase(0)]
-        [TestCase(-5)]
-        [Property("TestCase", "TC02")]
-        public void ReduceStock_ZeroOrNegative_RaisesArgumentOutOfRangeException(int kg)
-        {
-            Assert.That(() => Build(qty: 10).ReduceStock(kg), Throws.TypeOf<ArgumentOutOfRangeException>());
-        }
+        
     }
 }

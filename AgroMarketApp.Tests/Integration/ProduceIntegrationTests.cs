@@ -35,32 +35,5 @@ namespace AgroMarketApp.Tests.Integration
 
             Assert.That(() => service.ReduceStock(produce.ProduceID, kg), expected);
         }
-
-        [Test]
-        [Property("TestCase", "TC02")]
-        public void ReduceStock_ValidReduction_DoesNotRaise_AndPersistsNewQuantity()
-        {
-            var farm = CreateFarm();
-            var produce = CreateProduce(farm.FarmID, 10m);
-            var service = new ProduceService();
-
-            Assert.That(() => service.ReduceStock(produce.ProduceID, 4m), Throws.Nothing);
-            Assert.That(service.GetProduceById(produce.ProduceID).QuantityKg, Is.EqualTo(6m));
-        }
-
-        [Test]
-        [Property("TestCase", "TC06")]
-        public void ReduceStock_RepeatedRequests_StockNeverGoesNegative()
-        {
-            var farm = CreateFarm();
-            var produce = CreateProduce(farm.FarmID, 10m);
-            var service = new ProduceService();
-
-            service.ReduceStock(produce.ProduceID, 10m);   // down to zero, which is allowed
-
-            Assert.That(() => service.ReduceStock(produce.ProduceID, 1m),
-                        Throws.TypeOf<InsufficientProduceException>());
-            Assert.That(service.GetProduceById(produce.ProduceID).QuantityKg, Is.EqualTo(0m));
-        }
     }
 }

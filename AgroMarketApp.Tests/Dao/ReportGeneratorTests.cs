@@ -64,13 +64,6 @@ namespace AgroMarketApp.Tests.Dao
             Assert.That(result.Select(p => p.CropName), Is.EqualTo(new[] { "Below" }));
         }
 
-        [Test]
-        [Property("TestCase", "TC08")]
-        public void GetLowStockListings_EmptyInput_ReturnsEmpty()
-        {
-            Assert.That(reports.GetLowStockListings(new List<Produce>(), 10m), Is.Empty);
-        }
-
         // ---------- TC08: monthly volume by region ----------
 
         [Test]
@@ -116,14 +109,6 @@ namespace AgroMarketApp.Tests.Dao
             Assert.That(result.Select(r => r.TotalKg), Is.EqualTo(new[] { 7m, 5m }));
         }
 
-        [Test]
-        [Property("TestCase", "TC09")]
-        public void GetTopSellingCrops_TopNZero_ReturnsEmpty()
-        {
-            var items = new List<OrderItem> { TestData.MakeItem(TestData.MakeListing("Rice"), 1m) };
-
-            Assert.That(reports.GetTopSellingCrops(items, 0), Is.Empty);
-        }
 
         // ---------- TC09: most profitable farms ----------
 

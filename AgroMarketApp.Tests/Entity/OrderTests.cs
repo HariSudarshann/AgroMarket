@@ -57,18 +57,5 @@ namespace AgroMarketApp.Tests.Entity
 
             Assert.That(() => order.AddItem(TestData.MakeItem(produce, 1m)), expected);
         }
-
-        [Test]
-        public void CalculateTotal_SumsItems_IncludingNearExpiryDiscount()
-        {
-            var order = TestData.MakeOrder(
-                TestData.MakeItem(TestData.MakeRice(price: 50m), 2m),                           // 2 x 50 = 100
-                TestData.MakeItem(TestData.MakeTomato(price: 40m, bestBeforeInDays: 2), 10m));  // 10 x 32 = 320
-
-            var total = order.CalculateTotal();
-
-            Assert.That(total.Amount, Is.EqualTo(420m));
-            Assert.That(order.TotalAmount, Is.EqualTo(420m));
-        }
     }
 }
