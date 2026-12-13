@@ -1,3 +1,7 @@
 <Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="global.json" />
+  </Folder>
+  <Project Path="AgroMarketApp.Tests/AgroMarketApp.Tests.csproj" Id="ff1f73be-a8c3-4072-92bc-916b28128dcd" />
   <Project Path="AgroMarketApp/AgroMarketApp.csproj" />
 </Solution>
