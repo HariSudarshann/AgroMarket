@@ -1,0 +1,58 @@
+Summary
+  Generated on: 14-12-2026 - 15:57:24
+  Coverage date: 14-12-2026 - 15:55:08
+  Parser: Cobertura
+  Assemblies: 1
+  Classes: 36
+  Files: 36
+  Line coverage: 27.2%
+  Covered lines: 390
+  Uncovered lines: 1039
+  Coverable lines: 1429
+  Total lines: 2554
+  Branch coverage: 22% (101 of 458)
+  Covered branches: 101
+  Total branches: 458
+  Method coverage: 34% (95 of 279)
+  Full method coverage: 31.1% (87 of 279)
+  Covered methods: 95
+  Fully covered methods: 87
+  Total methods: 279
+
+AgroMarketApp                                                  27.2%
+  AgroMarketApp.Dao.BuyerDao                                      0%
+  AgroMarketApp.Dao.DatabaseContext                               0%
+  AgroMarketApp.Dao.DeliveryRouteDao                              0%
+  AgroMarketApp.Dao.FarmDao                                       0%
+  AgroMarketApp.Dao.OrderDao                                      0%
+  AgroMarketApp.Dao.OrderItemDao                                  0%
+  AgroMarketApp.Dao.ProduceDao                                    0%
+  AgroMarketApp.Entity.Buyer                                   53.5%
+  AgroMarketApp.Entity.DeliveryRoute                           89.6%
+  AgroMarketApp.Entity.Farm                                    57.6%
+  AgroMarketApp.Entity.Money                                   71.4%
+  AgroMarketApp.Entity.NonPerishable                             50%
+  AgroMarketApp.Entity.Order                                   78.9%
+  AgroMarketApp.Entity.OrderItem                               96.1%
+  AgroMarketApp.Entity.Perishable                              80.9%
+  AgroMarketApp.Entity.Produce                                 93.4%
+  AgroMarketApp.Entity.ProduceFactory                             0%
+  AgroMarketApp.Exceptions.BuyerNotFoundException              33.3%
+  AgroMarketApp.Exceptions.DeliveryRouteNotFoundException      33.3%
+  AgroMarketApp.Exceptions.EmptyOrderException                 33.3%
+  AgroMarketApp.Exceptions.InsufficientProduceException        33.3%
+  AgroMarketApp.Exceptions.InvalidListingException             33.3%
+  AgroMarketApp.Exceptions.ProduceExpiredException             33.3%
+  AgroMarketApp.Exceptions.StockReservationConflictException   33.3%
+  AgroMarketApp.Main.MainModule                                   0%
+  AgroMarketApp.Program                                           0%
+  AgroMarketApp.Services.BuyerService                          35.4%
+  AgroMarketApp.Services.ConcurrencyScenarios                  36.4%
+  AgroMarketApp.Services.DeliveryRouteService                  32.1%
+  AgroMarketApp.Services.FarmService                           37.9%
+  AgroMarketApp.Services.OrderItemService                      57.6%
+  AgroMarketApp.Services.OrderService                          81.3%
+  AgroMarketApp.Services.ProduceService                        45.2%
+  AgroMarketApp.Services.ReportGenerator                       51.9%
+  AgroMarketApp.Util.DBConnection                                 0%
+  AgroMarketApp.Util.PropertyUtil                                 0%
